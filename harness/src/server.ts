@@ -60,7 +60,7 @@ const server = createServer(async (request, response) => {
         endpoint: "/run",
         method: "POST",
         body: { input: "calculate 7 * 8" },
-        example: "curl -X POST https://harness.vdcomputers.in/run -H 'Content-Type: application/json' -d '{\"input\":\"calculate 7 * 8\"}'",
+        example: "curl -X POST http://localhost:8090/run -H 'Content-Type: application/json' -d '{\"input\":\"calculate 7 * 8\"}'",
       });
       return;
     }
