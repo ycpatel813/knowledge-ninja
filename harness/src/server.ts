@@ -55,6 +55,25 @@ const server = createServer(async (request, response) => {
       return;
     }
 
+    if (request.method === "GET" && request.url === "/run") {
+      json(response, 200, {
+        endpoint: "/run",
+        method: "POST",
+        body: { input: "calculate 7 * 8" },
+        example: "curl -X POST https://harness.vdcomputers.in/run -H 'Content-Type: application/json' -d '{\"input\":\"calculate 7 * 8\"}'",
+      });
+      return;
+    }
+
+    if (request.method === "GET" && request.url === "/multi") {
+      json(response, 200, {
+        endpoint: "/multi",
+        method: "POST",
+        body: { task: "Explain a safe deployment workflow" },
+      });
+      return;
+    }
+
     if (request.method === "POST" && request.url === "/run") {
       const input = String((await body(request)).input ?? "").trim();
       if (!input) return json(response, 400, { error: "input is required" });
