@@ -45,6 +45,16 @@ const server = createServer(async (request, response) => {
       return;
     }
 
+    if (request.method === "GET" && request.url === "/") {
+      json(response, 200, {
+        service: "Agent Harness Learning Lab",
+        status: "online",
+        mode: useRunware ? "runware" : "demo",
+        endpoints: ["GET /health", "POST /run", "POST /multi"],
+      });
+      return;
+    }
+
     if (request.method === "POST" && request.url === "/run") {
       const input = String((await body(request)).input ?? "").trim();
       if (!input) return json(response, 400, { error: "input is required" });
