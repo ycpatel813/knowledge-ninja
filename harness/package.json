@@ -1,0 +1,22 @@
+{
+  "name": "agent-harness-learning-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A dependency-light one-agent harness for learning agent architecture.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "serve": "node dist/server.js",
+    "multi": "npm run build && node dist/multi-agent-cli.js",
+    "dev": "tsx src/index.ts",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "eval": "npm run build && node dist/eval-runner.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "playwright": "^1.49.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
