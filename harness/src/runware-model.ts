@@ -30,6 +30,8 @@ export class RunwareModel implements Model {
   private readonly cacheEnabled = process.env.RUNWARE_CACHE !== "false";
   private readonly cacheFile = resolve(process.env.RUNWARE_CACHE_FILE ?? ".cache/runware-responses.json");
   private readonly cacheTtlMs = Number(process.env.RUNWARE_CACHE_TTL_MS ?? 604_800_000);
+  private readonly timeoutMs = Number(process.env.RUNWARE_TIMEOUT_MS ?? 45_000);
+  private readonly maxRetries = Number(process.env.RUNWARE_MAX_RETRIES ?? 2);
 
   async complete(messages: Message[], tools: Tool[]): Promise<Message> {
     console.log("RunwareModel.complete called with messages:", messages, "and tools:", tools);
@@ -51,7 +53,7 @@ export class RunwareModel implements Model {
       console.log(`[cache] Runware miss (${this.model})`);
     }
 
-    const response = await fetch("https://api.runware.ai/v1/chat/completions", {
+    const response = await this.fetchWithRetry("https://api.runware.ai/v1/chat/completions", {
       method: "POST",
       headers: {
         Authorization: `Bearer ${this.apiKey}`,
@@ -121,6 +123,21 @@ export class RunwareModel implements Model {
     };
     if (this.cacheEnabled) await this.writeCache(cacheKey, result);
     return result;
+  }
+
+  private async fetchWithRetry(url: string, init: RequestInit): Promise<Response> {
+    for (let attempt = 0; attempt <= this.maxRetries; attempt++) {
+      try {
+        const response = await fetch(url, { ...init, signal: AbortSignal.timeout(this.timeoutMs) });
+        if (response.ok || response.status < 500 || attempt === this.maxRetries) return response;
+      } catch (error) {
+        if (attempt === this.maxRetries) throw error;
+      }
+      const delayMs = 250 * 2 ** attempt;
+      console.warn(`[runware] retry ${attempt + 1}/${this.maxRetries} after ${delayMs}ms`);
+      await new Promise((resolveDelay) => setTimeout(resolveDelay, delayMs));
+    }
+    throw new Error("Runware request did not return a response.");
   }
 
   private getCacheKey(messages: Message[], tools: Tool[]): string {

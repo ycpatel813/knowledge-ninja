@@ -33,7 +33,7 @@ export interface Model {
 
 export interface TraceEvent {
   at: string;
-  type: "run.started" | "model.called" | "tool.called" | "tool.finished" | "run.finished" | "run.failed";
+  type: "run.started" | "model.called" | "tool.called" | "tool.output_truncated" | "tool.finished" | "run.finished" | "run.failed";
   data: Record<string, unknown>;
 }
 

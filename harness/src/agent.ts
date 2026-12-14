@@ -34,6 +34,13 @@ export class OneAgentHarness {
           ? await tool.run(response.toolCall.input)
           : { name: response.toolCall.name, output: "Unknown tool.", ok: false };
 
+        const maxOutput = Number(process.env.HARNESS_MAX_TOOL_OUTPUT_CHARS ?? 12_000);
+        if (toolResult.output.length > maxOutput) {
+          const removed = toolResult.output.length - maxOutput;
+          toolResult.output = `${toolResult.output.slice(0, maxOutput)}\n[output truncated; ${removed} characters omitted]`;
+          tracer.add("tool.output_truncated", { step, name: toolResult.name, removed });
+        }
+
         tracer.add("tool.finished", { step, name: toolResult.name, ok: toolResult.ok });
         messages.push({
           role: "tool",

@@ -71,6 +71,10 @@ RUNWARE_CACHE_FILE=.cache/runware-responses.json
 
 To force a fresh API request, set `RUNWARE_CACHE=false`. The cache is local, ignored by git, and cache failures never stop an agent run.
 
+Tool output is truncated before it is returned to the model, protecting context size and cost.
+Configure `HARNESS_MAX_TOOL_OUTPUT_CHARS` (default `12000`). Runware calls have a timeout and retry
+transient server failures using `RUNWARE_TIMEOUT_MS` and `RUNWARE_MAX_RETRIES`.
+
 PowerShell setup:
 
 ```powershell
