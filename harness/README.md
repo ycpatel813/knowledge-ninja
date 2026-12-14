@@ -75,7 +75,7 @@ PowerShell setup:
 
 ```powershell
 $env:RUNWARE_API_KEY = "your-runware-key"
-$env:HARNESS_WORKSPACE = "D:\git\knowledge-ninja"
+$env:HARNESS_WORKSPACE = "."
 $env:RUNWARE_MODEL = "alibaba:qwen@4-flash" # optional
 npm start -- "Inspect the TypeScript harness, find the main agent loop, and explain one improvement"
 ```
