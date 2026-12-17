@@ -1,0 +1,4 @@
+$ python rag.py search Can\ I\ put\ multiple\ coupons\ on\ the\ same\ purchase\? --mode keyword
+
+1. [warranty#1]  score=-2.23902  source=warranty.md
+   The hardware warranty lasts 12 months from purchase and covers manufacturing defects. Accidental damage is not covered.

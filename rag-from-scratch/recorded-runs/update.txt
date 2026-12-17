@@ -1,0 +1,10 @@
+# Modify a copy of returns.md, then try the old index
+
+Documents/model changed. Run: python rag.py index
+
+$ python rag.py index
+Indexed 11 chunks from 5 files
+Vector matrix: (11, 384); dtype: float32
+First chunk: account#1
+First vector, first 8 values: [-0.08079999685287476, -0.020500000566244125, 0.022600000724196434, 0.054499998688697815, 0.06719999760389328, 0.07440000027418137, -0.008100000210106373, -0.02449999935925007]
+First vector L2 norm: 1.000

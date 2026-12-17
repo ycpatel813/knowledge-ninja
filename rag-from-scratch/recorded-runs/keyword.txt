@@ -1,0 +1,4 @@
+$ python rag.py search What\ does\ WR-417\ mean\? --mode keyword
+
+1. [warranty#2]  score=-4.02350  source=warranty.md
+   Error code WR-417 means a warranty photo was not attached. Upload a clear picture of the serial-number label and try again.

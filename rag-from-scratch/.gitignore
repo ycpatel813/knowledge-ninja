@@ -1,0 +1,7 @@
+.venv/
+.models/
+index/
+__pycache__/
+*.py[cod]
+.env
+*.gguf

@@ -1,0 +1,8 @@
+$ python rag.py search How\ much\ does\ overnight\ international\ shipping\ to\ Mars\ cost\? --mode dense
+
+1. [shipping#2]  score=0.33713  source=shipping.md
+   If tracking shows delivered but no package arrived, check with neighbors and at the delivery location. Contact support if it is still missing after 24 hours.
+2. [shipping#1]  score=0.33449  source=shipping.md
+   Standard shipping normally takes 3 to 5 business days after dispatch. This is a delivery estimate, not the return window.
+3. [account#2]  score=0.21390  source=account.md
+   To cancel an order that has not shipped, select Cancel order on the order details page. Orders that have already shipped must follow the returns process.

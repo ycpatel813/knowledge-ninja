@@ -1,0 +1,11 @@
+test_citations (__main__.LabTests.test_citations) ... ok
+test_exact_code (__main__.LabTests.test_exact_code) ... ok
+test_matrix (__main__.LabTests.test_matrix) ... ok
+test_overlap (__main__.LabTests.test_overlap) ... ok
+test_refund_paraphrase (__main__.LabTests.test_refund_paraphrase) ... ok
+test_scope (__main__.LabTests.test_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.335s
+
+OK

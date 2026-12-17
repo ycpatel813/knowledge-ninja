@@ -1,0 +1,4 @@
+$ python rag.py ask When\ will\ the\ money\ be\ back\ on\ my\ card\ after\ the\ warehouse\ approves\ my\ parcel\? --mode dense --top 2 --backend llamacpp
+
+The refund will be back on your card within 5 to 7 business days after the warehouse accepts the return. [returns#2]
+Citation check: source IDs exist (claim accuracy still needs checking)

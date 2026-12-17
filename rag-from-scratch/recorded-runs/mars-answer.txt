@@ -1,0 +1,3 @@
+$ python rag.py ask How\ much\ does\ overnight\ international\ shipping\ to\ Mars\ cost\? --mode dense --top 2 --backend llamacpp
+
+Not found in the provided documents.

@@ -1,0 +1,3 @@
+$ python rag.py ask When\ will\ the\ money\ be\ back\ on\ my\ card\ after\ the\ warehouse\ approves\ my\ parcel\? --mode dense --top 2 --backend llamacpp
+
+Not found in the provided documents.

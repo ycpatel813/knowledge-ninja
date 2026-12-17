@@ -1,0 +1,15 @@
+$ python rag.py baseline When\ will\ the\ money\ be\ back\ on\ my\ card\ after\ the\ warehouse\ approves\ my\ parcel\? --backend llamacpp
+
+WITHOUT RETRIEVAL: The time it takes for your money to be returned to your card after the warehouse approves your parcel depends on several factors, including the specific policies of the warehouse and the bank where your card is linked. Generally, the process involves the warehouse sending the parcel to the recipient, and then the bank processing the transaction. Here are some common steps:
+
+1. **Warehouse Approval**: The warehouse verifies that the parcel is valid and the recipient is eligible for the service.
+
+2. **Bank Processing**: The bank processes the transaction, which may involve verifying the recipient's account details and ensuring the funds are available.
+
+3. **Transaction Completion**: Once the bank processes the transaction, the funds are transferred to the recipient's card.
+
+4. **Card Update**: The recipient's card is updated to reflect the new balance.
+
+5. **Money Return**: The money is returned to the recipient's card.
+
+The exact time frame can vary, but it typically takes a few days to a week. If you have any specific questions

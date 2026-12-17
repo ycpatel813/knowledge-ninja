@@ -1,0 +1,7 @@
+$ python rag.py index
+
+Indexed 11 chunks from 5 files
+Vector matrix: (11, 384); dtype: float32
+First chunk: account#1
+First vector, first 8 values: [-0.0808, -0.0205, 0.0226, 0.0545, 0.0672, 0.0744, -0.0081, -0.0245]
+First vector L2 norm: 1.000
