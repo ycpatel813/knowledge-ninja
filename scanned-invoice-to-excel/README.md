@@ -2,6 +2,8 @@
 
 A CPU-only, local inference demo with two fictional, image-only PDFs. It extracts **only the fields in this demo layout**. It does not upload invoices, require an API key, pay invoices, or approve accounting entries.
 
+[Watch the Knowledge Ninja walkthrough in Hinglish](https://youtu.be/VKHoEwZ1FhY).
+
 ## 1. Clone the lab
 
 Install [Git](https://git-scm.com/downloads) and **64-bit Python 3.12**. In PowerShell on Windows, or Terminal on Linux/macOS, run:
