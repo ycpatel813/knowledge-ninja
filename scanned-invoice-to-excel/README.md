@@ -30,6 +30,8 @@ Only installation and setup need internet. The initial model/runtime download is
 
 ## 2. Set up and run: Linux / macOS
 
+**macOS compatibility:** The [pinned ONNX Runtime release](https://pypi.org/project/onnxruntime/1.32.0/#files) provides a Python 3.12 Mac wheel only for Apple silicon (`arm64`) on macOS 14 or later. Use native ARM64 Python, not an Intel Python under Rosetta. Intel Macs cannot install these pins natively; use a supported Linux environment instead. The recorded run was on Linux. The complete workflow has not been verified on macOS or Windows.
+
 ```bash
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
