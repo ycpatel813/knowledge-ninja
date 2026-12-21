@@ -1,0 +1,46 @@
+{
+  "system": "Windows 10 x64 (build 19045)",
+  "python": "3.14.3",
+  "identical_source_wheels": true,
+  "payload_bytes": 2097152,
+  "versions": [
+    {
+      "version": "uv 0.13.17 (d5cdcc6f2 2026-12-16 x86_64-pc-windows-msvc)",
+      "verified_imports": [
+        "1.0.0",
+        "1.0.0"
+      ],
+      "counts_after_a_and_b": [
+        {
+          "cache_paths": 1,
+          "distinct_files": 1,
+          "distinct_payload_bytes": 2097152
+        },
+        {
+          "cache_paths": 2,
+          "distinct_files": 2,
+          "distinct_payload_bytes": 4194304
+        }
+      ]
+    },
+    {
+      "version": "uv 0.14.0 (5fa93ac02 2026-12-17 x86_64-pc-windows-msvc)",
+      "verified_imports": [
+        "1.0.0",
+        "1.0.0"
+      ],
+      "counts_after_a_and_b": [
+        {
+          "cache_paths": 1,
+          "distinct_files": 1,
+          "distinct_payload_bytes": 2097152
+        },
+        {
+          "cache_paths": 1,
+          "distinct_files": 1,
+          "distinct_payload_bytes": 2097152
+        }
+      ]
+    }
+  ]
+}
