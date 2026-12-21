@@ -1,0 +1,16 @@
+layout: sequence
+
+buyer: Buyer
+checkout: Checkout API
+payment: Payment API
+
+buyer -> checkout: Place order
+checkout -> payment: Authorize payment
+payment -> checkout: Reply lost {
+  style.stroke-dash: 3
+  style.stroke: "#B42318"
+  target-arrowhead.shape: cross
+  width: 140
+}
+checkout -- payment: 2s timeout
+checkout -> buyer: Payment pending {style.stroke-dash: 3}
