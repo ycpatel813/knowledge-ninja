@@ -1,0 +1,10 @@
+layout: sequence
+
+buyer: Buyer
+checkout: Checkout API
+payment: Payment API
+
+buyer -> checkout: Place order
+checkout -> payment: Authorize payment
+payment -> checkout: Authorized {style.stroke-dash: 3}
+checkout -> buyer: Show receipt {style.stroke-dash: 3}
