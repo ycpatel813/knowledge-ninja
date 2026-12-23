@@ -1,0 +1,7 @@
+{
+  "facts": [
+    {"title":"Manager pattern","detail":"A supervisor invokes specialist workers.","source":"https://openai.github.io/openai-agents-python/multi_agent/"},
+    {"title":"Nested delegation","detail":"Workers request trusted capabilities through a broker.","source":"https://openai.github.io/openai-agents-python/tools/"},
+    {"title":"Process lifecycle","detail":"Wait for completion, then reclaim process resources.","source":"https://docs.python.org/3/library/multiprocessing.html"}
+  ]
+}
