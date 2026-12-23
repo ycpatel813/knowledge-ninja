@@ -1,0 +1,115 @@
+{
+  "id": "BrightDeskBooking",
+  "name": "BrightDesk voice booking (local lab)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "voice-booking",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "5f3aa237-38f2-4616-90d8-8d7922bf9cb5",
+      "name": "Booking Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "d46cf322-d262-4227-8d17-38f7ede2ee1b"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8766/dispatch",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 3000
+        }
+      },
+      "id": "be11c84b-0f15-41ec-bdc3-560fb704144a",
+      "name": "Booking API (retry 3)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        260,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 500,
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json }}",
+        "options": {}
+      },
+      "id": "e7dd00ad-d94c-44f9-bbab-fdaf05e0dbf6",
+      "name": "Reply success or business denial",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        540,
+        -120
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ {ok:false, code:\"SERVICE_UNAVAILABLE\", message:\"Booking status not confirmed\"} }}",
+        "options": {
+          "responseCode": 503
+        }
+      },
+      "id": "8d0b15a7-bccd-469d-880a-b5d68979e477",
+      "name": "Reply service unavailable",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        540,
+        120
+      ]
+    }
+  ],
+  "connections": {
+    "Booking Webhook": {
+      "main": [
+        [
+          {
+            "node": "Booking API (retry 3)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Booking API (retry 3)": {
+      "main": [
+        [
+          {
+            "node": "Reply success or business denial",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Reply service unavailable",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false,
+  "pinData": {}
+}
