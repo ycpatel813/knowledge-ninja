@@ -37,3 +37,7 @@ The local data was authored for this demo. It is not suitable for investing.
 
 ## Verified remote discovery (23 December 2026)
 The test successfully initialized both remote sessions. The first page returned 25 Bhavcopy tools and 18 CM Market tools. These counts are observations, not a version guarantee. The actual schema for the history tool required a symbol, months (integer up to 3), and endDate; the quote tool required symbol. The tutorial illustrates the request format without executing either market-data call. Always rely on the current discovery output.
+
+## Video walkthroughs
+- Full practical tutorial (Hindi): https://youtu.be/I3fSPRUe_sA
+- Short: https://youtube.com/shorts/zNzDMI1AMlU
