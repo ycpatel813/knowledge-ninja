@@ -1,0 +1,8 @@
+node_modules/
+.agents/
+.npm/
+browser-cache/
+browser-temp/
+demo/design-system/
+demo/captures/
+__pycache__/

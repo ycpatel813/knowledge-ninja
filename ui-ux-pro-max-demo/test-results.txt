@@ -1,0 +1,16 @@
+PASS: before — 8 shipments, 2 delayed
+PASS: before — filter, search, empty state, reset, exception shortcut
+PASS: after — 8 shipments, 2 delayed
+PASS: after — filter, search, empty state, reset, exception shortcut
+PASS: 375px — no page overflow, filtering and reset
+PASS: 768px — no page overflow, filtering and reset
+PASS: 1024px — no page overflow, filtering and reset
+PASS: 1440px — no page overflow, filtering and reset
+PASS: reduced motion — transition duration 0s
+PASS: keyboard focus — visible outline
+PASS: no JavaScript runtime errors
+PASS: foreground/background contrast 9.90:1
+PASS: card-foreground/card contrast 10.36:1
+PASS: on-primary/primary contrast 8.72:1
+PASS: on-accent/accent contrast 6.59:1
+PASS: muted-foreground/background contrast 7.24:1

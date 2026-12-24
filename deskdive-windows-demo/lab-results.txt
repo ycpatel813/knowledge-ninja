@@ -1,0 +1,13 @@
+MCP connected: deskdive 0.4.2
+Tools: desktop_observe, desktop_act, overlay_annotate, session_status, session_resume, session_stop
+OBSERVE 01-before: 1366x768 / observation_id=1
+ACTION focus sample field: {"elapsed_ms": 273, "observation_id": 3, "status": "verified", "timings": {"execution_ms": 273, "grounding_ms": null, "queued_ms": 0}, "verdict": {"uncertain": {"reason": "Screen changed outside the target region"}}}
+OBSERVE 02-focused: 1366x768 / observation_id=4
+ACTION type sample note: {"observation_id": 4, "status": "executed", "timings": {"execution_ms": 316, "grounding_ms": null, "queued_ms": 0}}
+OBSERVE 03-typed: 1366x768 / observation_id=7
+ACTION save sample note: {"elapsed_ms": 225, "observation_id": 9, "status": "verified", "timings": {"execution_ms": 225, "grounding_ms": null, "queued_ms": 0}, "verdict": {"uncertain": {"reason": "Screen changed outside the target region"}}}
+OBSERVE 04-saved: 1366x768 / observation_id=10
+INPUT CHECK: 'Meeting notes 2026'
+APP RESULT: 'Saved: Meeting notes 2026'
+PASS: real DeskDive MCP actions changed the local application
+Session stopped

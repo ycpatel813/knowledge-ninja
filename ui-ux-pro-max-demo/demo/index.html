@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parcel Pulse — Operations dashboard</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="tokens.css">
+<link id="theme" rel="stylesheet" href="after.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to dashboard</a>
+<header class="top"><div class="brand">
+<svg aria-hidden="true" viewBox="0 0 48 48" width="42" height="42" fill="none" stroke="currentColor" stroke-width="3"><path d="M24 4 43 15v20L24 45 5 35V15zM5 15l19 11 19-11M24 26v19M15 10l19 11"/></svg>
+<div><strong>Parcel Pulse</strong><small>Operations workspace</small></div></div><div class="sample">SAMPLE DATA</div></header>
+<main id="main">
+<div class="intro"><div><p class="eyebrow">FULFILLMENT / DAILY OVERVIEW</p><h1>Shipment operations</h1><p>Track deliveries, identify exceptions and filter active shipments.</p></div><a class="download" href="#shipments">View shipments ↓</a></div>
+<section class="metrics" aria-label="Shipment status totals">
+<article class="metric"><h2>Total shipments</h2><strong id="total"></strong><p>In this sample day</p></article>
+<article class="metric"><h2>Delivered</h2><strong id="delivered"></strong><p>Completed successfully</p></article>
+<article class="metric"><h2>In transit</h2><strong id="transit"></strong><p>On the move</p></article>
+<article class="metric"><h2>Delayed</h2><strong id="delayed"></strong><p>Needs attention</p></article>
+</section>
+<div class="body-grid">
+<section class="panel" aria-labelledby="regions-title">
+<h2 id="regions-title">Shipments by region</h2><p class="sub">Counts from the same sample dataset</p><div id="bars" class="bars"></div>
+</section>
+<section class="panel priorities" aria-labelledby="priority-title"><h2 id="priority-title">Exception queue</h2><p class="sub">Find shipments that require intervention.</p><div class="attention"><div class="notice-count" id="queueCount"></div><div><strong>Delayed shipments</strong><p>Inspect the exception queue</p></div></div><button id="show-delayed" type="button">Filter delayed shipments</button></section>
+</div>
+<section id="shipments" class="panel table-panel" aria-labelledby="list-title"><div class="section-head"><div><h2 id="list-title">Shipment directory</h2><p class="sub">Search by shipment ID or region.</p></div><div class="controls"><div><label for="search">Search shipments</label><input type="search" id="search" placeholder="e.g. West"></div><div><label for="status">Status</label><select id="status"><option value="All">All statuses</option><option>Delivered</option><option>In transit</option><option>Delayed</option></select></div><button type="button" id="reset">Reset</button></div></div>
+<p class="results" id="results" role="status" aria-live="polite"></p><div class="shipment-list" id="list"></div></section>
+<footer>Parcel Pulse · Original demonstration · Fictional shipment records</footer>
+</main>
+<script src="app.js"></script></body></html>
