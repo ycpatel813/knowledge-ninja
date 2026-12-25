@@ -1,0 +1,39 @@
+MLflow version: 3.19.0
+
+CASE 1: Original agent
+Observed failure: KeyError 'kn-104'
+Trace status: ERROR
+Trace ID: tr-4a412129151cc9f32b730c475b1a9ce4
+  order_agent: SpanStatusCode.ERROR
+  lookup_order: SpanStatusCode.ERROR
+  Tool inputs: {'order_id': 'kn-104'}
+
+CASE 2: Fixed agent
+Result: SHIPPED
+Trace status: OK
+Trace ID: tr-78b58c86f99387e0f32667212eb51513
+  order_agent: SpanStatusCode.OK
+  lookup_order: SpanStatusCode.OK
+
+✨ Evaluation completed.
+
+Metrics and evaluation results are logged to the MLflow run:
+  Run name: resilient-croc-759
+  Run ID: 77f5bdd21df048efa1b9d62e982ca19e
+
+To view the detailed evaluation results with sample-wise scores,
+open the Traces tab in the Run page in the MLflow UI.
+
+ORIGINAL: 1/3 correct (33.3%)
+
+✨ Evaluation completed.
+
+Metrics and evaluation results are logged to the MLflow run:
+  Run name: luxuriant-slug-577
+  Run ID: 5171d73e661f4e81be4f99a9ec9b0cb6
+
+To view the detailed evaluation results with sample-wise scores,
+open the Traces tab in the Run page in the MLflow UI.
+
+FIXED: 3/3 correct (100.0%)
+PASS: fixed version meets every regression case

@@ -1,0 +1,31 @@
+Windows real offline lab — 25 Dec 2026. Selected verified output, session IDs omitted.
+Initial installed version: Freefall 0.2.0
+Official MSI checksum matched: B77BCDE14680B6ED3BDC911CBBB604E88D149E8F4D581507BFBB9A40CF45CDDC
+MSI bytes: 31043871
+Signature: NotSigned
+Installer exit: 0
+Installed version: Freefall 0.3.1
+
+Exact script run: Test-Freefall.ps1 (invoked as PowerShell script block for testing)
+1. Verify the expected no-brain error (an unused loopback port).
+error: cannot reach the brain: No connection could be made because the target machine actively refused it. (os error 10061)
+Expected exit: 1
+2. Local fake brain LISTENING 127.0.0.1:8799
+hosted services: none, the brain's planner, safety check and speech-to-text stay on this computer
+connected, no screen sent (no --text: connection check only)
+Connection-only check exit: 0
+3. Run a simulated desktop task with the fake provider.
+c_000000000001 ok=true
+c_000000000002 ok=true
+c_000000000003 ok=true
+c_000000000004 ok=true
+c_000000000005 ok=true
+say: This is a dry run. I plan every click and key, and post nothing.
+Synthetic task exit: 0
+PASS: offline connection and dry run.
+Stopped only the demo brain process.
+Script exit 0.
+
+Separate incomplete-provider diagnostic:
+note: provider spec 'gemini' needs a model, e.g. gemini:<model>: every request will fail until you name one, then restart this brain
+Client failed due to missing Gemini key; no hosted result tested. Client exit 1.
