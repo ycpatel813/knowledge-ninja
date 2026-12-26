@@ -1,0 +1,4 @@
+Paused at: shipping_fee (349,)
+Policy approved: 49
+Policy declined: PermissionError: Local policy declined
+Both policy cases passed.
