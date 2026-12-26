@@ -1,0 +1,33 @@
+Finite-difference checks: PASS
+rnn 11 parameters 1040
+  length=  8 accuracy=23.63%
+  length= 32 accuracy=21.88%
+  length= 64 accuracy=23.44%
+  length=128 accuracy=21.29%
+rnn 22 parameters 1040
+  length=  8 accuracy=10.16%
+  length= 32 accuracy=13.09%
+  length= 64 accuracy=11.13%
+  length=128 accuracy=11.91%
+rnn 33 parameters 1040
+  length=  8 accuracy=12.11%
+  length= 32 accuracy=13.67%
+  length= 64 accuracy=11.91%
+  length=128 accuracy=12.30%
+attention 11 parameters 920
+  length=  8 accuracy=100.00%
+  length= 32 accuracy=100.00%
+  length= 64 accuracy=100.00%
+  length=128 accuracy=100.00%
+attention 22 parameters 920
+  length=  8 accuracy=100.00%
+  length= 32 accuracy=100.00%
+  length= 64 accuracy=100.00%
+  length=128 accuracy=100.00%
+attention 33 parameters 920
+  length=  8 accuracy=100.00%
+  length= 32 accuracy=100.00%
+  length= 64 accuracy=100.00%
+  length=128 accuracy=100.00%
+rnn mean %: 15.3 16.21 15.49 15.17
+attention mean %: 100.0 100.0 100.0 100.0
