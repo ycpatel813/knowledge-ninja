@@ -1,0 +1,5 @@
+STABLE_RELEASE: ready; 1 escalation committed
+CANDIDATE: startup failed (missing lab identity file)
+ROLLBACK: old configuration ready; escalation_rows=1
+PERSISTENCE: same idempotency response after restart
+LOCAL RECOVERY PASSED (not Kubernetes rollout).
