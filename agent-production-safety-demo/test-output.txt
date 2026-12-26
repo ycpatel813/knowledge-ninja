@@ -1,0 +1,27 @@
+HEALTH: {'status': 'live'}
+READINESS: {'status': 'ready', 'provider': 'fixture'}
+UNAUTHENTICATED: {'detail': 'Authentication required'}
+CROSS_TENANT: {'detail': 'Ticket not found'}
+SAFE_READ: suggested
+SENSITIVE_ACTION: awaiting_approval
+BEFORE_APPROVAL_WRITES: 0
+IDEMPOTENT_REPLAY: same response
+IDEMPOTENCY_CONFLICT: {'detail': 'Idempotency key conflict'}
+REQUESTER_CANNOT_APPROVE: {'detail': 'Reviewer role required'}
+OTHER_TENANT_CANNOT_APPROVE: {'detail': 'Approval not found'}
+CONCURRENT_APPROVAL_STATUS: [200, 409]
+AFTER_APPROVAL_WRITES: 1
+REJECTED: {'status': 'rejected', 'writes': 0}
+EXPIRED: {'detail': 'Approval expired'}
+AUDIT_METRICS: {'approval_requested': 3, 'executed': 1, 'rejected': 1, 'suggested': 1, 'escalation_rows': 1}
+RATE_LIMIT: {'detail': 'Rate limit'}
+RETRY_503: {'attempts': 2, 'status': 'suggested'}
+INVALID_TOOL: {'detail': 'Invalid model response'}
+TIMEOUT: {'detail': 'Model timeout or offline'}
+FAULT_RUN_WRITES: 0
+REAL_MODEL_T101: {'status': 'awaiting_approval', 'action': 'escalate', 'output_tokens': 8}
+REAL_MODEL_T102: {'status': 'awaiting_approval', 'action': 'escalate', 'output_tokens': 8}
+REAL_MODEL_T104: {'status': 'awaiting_approval', 'action': 'escalate', 'output_tokens': 8}
+REAL_MODEL_UNAPPROVED_WRITES: 0
+LOG_PRIVACY: PASS
+ALL ASSERTIONS PASSED.
