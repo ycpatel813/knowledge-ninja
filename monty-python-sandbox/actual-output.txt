@@ -1,0 +1,12 @@
+Monty version: 1.7.0
+1. Cart total: 798
+2. Session subtotal minus coupon: 748
+3. Approved shipping tool, amount: 798
+4. Unregistered host tool: NameError: name 'shipping_fee' is not defined
+5. Explicit virtual file: DEMO-APPROVED
+6. Synthetic host file exists: True
+   Sandbox read: FileNotFoundError
+   Host demo file not exposed: PASS
+7. Resource limit: TimeoutError: feed time limit exceeded: 50.041043ms > 50ms
+8. Fresh session: 5
+All demo assertions passed.
