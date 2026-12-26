@@ -1,0 +1,138 @@
+{
+  "rnn": [
+    {
+      "seed": 11,
+      "parameters": 1040,
+      "metrics": {
+        "8": {
+          "accuracy": 0.236328125,
+          "cpu_median_ms_batch64": 0.11358799997651658
+        },
+        "32": {
+          "accuracy": 0.21875,
+          "cpu_median_ms_batch64": 0.9787459999870407
+        },
+        "64": {
+          "accuracy": 0.234375,
+          "cpu_median_ms_batch64": 3.4430750000069565
+        },
+        "128": {
+          "accuracy": 0.212890625,
+          "cpu_median_ms_batch64": 2.779164999992645
+        }
+      }
+    },
+    {
+      "seed": 22,
+      "parameters": 1040,
+      "metrics": {
+        "8": {
+          "accuracy": 0.1015625,
+          "cpu_median_ms_batch64": 0.1277689999596987
+        },
+        "32": {
+          "accuracy": 0.130859375,
+          "cpu_median_ms_batch64": 0.4877700000065488
+        },
+        "64": {
+          "accuracy": 0.111328125,
+          "cpu_median_ms_batch64": 1.1388920000285907
+        },
+        "128": {
+          "accuracy": 0.119140625,
+          "cpu_median_ms_batch64": 2.002497999967545
+        }
+      }
+    },
+    {
+      "seed": 33,
+      "parameters": 1040,
+      "metrics": {
+        "8": {
+          "accuracy": 0.12109375,
+          "cpu_median_ms_batch64": 0.14923099996622113
+        },
+        "32": {
+          "accuracy": 0.13671875,
+          "cpu_median_ms_batch64": 0.5635020000340774
+        },
+        "64": {
+          "accuracy": 0.119140625,
+          "cpu_median_ms_batch64": 4.457613999989007
+        },
+        "128": {
+          "accuracy": 0.123046875,
+          "cpu_median_ms_batch64": 4.698499000028278
+        }
+      }
+    }
+  ],
+  "attention": [
+    {
+      "seed": 11,
+      "parameters": 920,
+      "metrics": {
+        "8": {
+          "accuracy": 1.0,
+          "cpu_median_ms_batch64": 0.0640750000115986
+        },
+        "32": {
+          "accuracy": 1.0,
+          "cpu_median_ms_batch64": 0.1484089999621574
+        },
+        "64": {
+          "accuracy": 1.0,
+          "cpu_median_ms_batch64": 0.2610760000152368
+        },
+        "128": {
+          "accuracy": 1.0,
+          "cpu_median_ms_batch64": 5.196974999989834
+        }
+      }
+    },
+    {
+      "seed": 22,
+      "parameters": 920,
+      "metrics": {
+        "8": {
+          "accuracy": 1.0,
+          "cpu_median_ms_batch64": 0.08669800001825934
+        },
+        "32": {
+          "accuracy": 1.0,
+          "cpu_median_ms_batch64": 0.17004199997927572
+        },
+        "64": {
+          "accuracy": 1.0,
+          "cpu_median_ms_batch64": 0.27724000000262095
+        },
+        "128": {
+          "accuracy": 1.0,
+          "cpu_median_ms_batch64": 2.1772359999658875
+        }
+      }
+    },
+    {
+      "seed": 33,
+      "parameters": 920,
+      "metrics": {
+        "8": {
+          "accuracy": 1.0,
+          "cpu_median_ms_batch64": 0.07661299997607784
+        },
+        "32": {
+          "accuracy": 1.0,
+          "cpu_median_ms_batch64": 0.17240500000070824
+        },
+        "64": {
+          "accuracy": 1.0,
+          "cpu_median_ms_batch64": 0.30052400001068236
+        },
+        "128": {
+          "accuracy": 1.0,
+          "cpu_median_ms_batch64": 0.638843000047018
+        }
+      }
+    }
+  ]
+}
