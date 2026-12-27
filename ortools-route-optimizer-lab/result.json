@@ -1,0 +1,64 @@
+{
+  "version": "9.15.6755",
+  "points": [
+    [
+      0,
+      0
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      8,
+      3
+    ]
+  ],
+  "baseline": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    0
+  ],
+  "baseline_distance": 72,
+  "optimized": [
+    0,
+    4,
+    1,
+    7,
+    3,
+    6,
+    2,
+    5,
+    0
+  ],
+  "optimized_distance": 28,
+  "exhaustive_optimum": 28,
+  "savings_pct": 61.1,
+  "validations": "PASS"
+}
