@@ -1,0 +1,9 @@
+{
+  "name": "knowledge-ninja-vgpu-demo",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@vgpu/wgsl": "0.7.1",
+    "vgpu": "0.7.1"
+  }
+}
