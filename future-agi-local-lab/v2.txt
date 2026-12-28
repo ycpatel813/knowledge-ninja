@@ -1,0 +1,9 @@
+Future AGI Agent Learning Kit 0.3.9
+traceAI 1.5.2
+OpenTelemetry SDK 1.42.1
+Local evaluation: v2
+A100 | expected=Shipped | actual=Shipped | PASS
+B200 | expected=Processing | actual=Processing | PASS
+Z999 | expected=Not found | actual=Not found | PASS
+RESULT: 3/3 passed
+TRACE: 9 spans, 3 complete linked trace trees
