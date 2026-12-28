@@ -1,0 +1,10 @@
+{
+  "precision_at_3": 0.6666666666666666,
+  "recall_at_3": 1.0,
+  "reciprocal_rank": 0.5,
+  "rrf_authorized": {
+    "A": 0.03252247488101534,
+    "C": 0.03252247488101534
+  },
+  "checks": "PASS"
+}
