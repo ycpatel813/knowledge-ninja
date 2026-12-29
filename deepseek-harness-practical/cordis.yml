@@ -1,0 +1,3 @@
+- insert:
+    - id: kn-demo
+      name: "/ABSOLUTE/PATH/kn-demo.mjs"
