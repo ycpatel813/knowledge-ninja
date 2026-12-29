@@ -1,0 +1,13 @@
+MCP discovery: get_stock, get_price
+REQUEST: Check available stock for SKU KB-101.
+MODEL: {"name": "get_stock", "arguments": {"sku": "KB-101"}}
+MCP RESULT: 7 | PASS | 18.78 sec
+REQUEST: What is the price of SKU MS-202 in rupees?
+MODEL: {"name": "get_price", "arguments": {"sku": "MS-202"}}
+MCP RESULT: 599 | PASS | 21.66 sec
+REQUEST: Check available stock for SKU MS-202.
+MODEL: {"name": "get_stock", "arguments": {"sku": "MS-202"}}
+MCP RESULT: 12 | PASS | 34.09 sec
+HOST GUARD: delete_stock | Tool not allowed | PASS
+HOST GUARD: get_stock | Unknown SKU | PASS
+TOOL SELECTION: 3/3 passed
