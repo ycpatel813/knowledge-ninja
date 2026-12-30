@@ -1,0 +1,14 @@
+Model: HuggingFaceTB/SmolLM2-135M-Instruct | CPU | fp32 base | Seed 42
+Train (synthetic): 60 | Held-out: 15
+Baseline exact: 0/15
+Trainable parameters: 460,800 / 134,975,808 (0.341%)
+step=001 train loss=4.7035
+step=010 train loss=1.6859
+step=020 train loss=0.5350
+step=030 train loss=0.2808
+step=040 train loss=0.1479
+step=050 train loss=0.1332
+step=060 train loss=0.0367
+LoRA exact: 14/15
+Training seconds: 233.1
+Adapter and results saved.

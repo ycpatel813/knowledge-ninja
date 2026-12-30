@@ -1,0 +1,213 @@
+{
+  "seed": 20261230,
+  "vocab": [
+    "<bos>",
+    "<eos>",
+    "ask",
+    "->",
+    "please",
+    "kindly",
+    "quickly",
+    "simply",
+    "now",
+    "today",
+    "again",
+    "once",
+    "here",
+    "next",
+    "red",
+    "blue",
+    "green",
+    "yellow",
+    "fruit",
+    "vehicle",
+    "cherry",
+    "firetruck",
+    "blueberry",
+    "submarine",
+    "pear",
+    "tractor",
+    "banana",
+    "taxi"
+  ],
+  "params": 10556,
+  "train_count": 160,
+  "validation_count": 40,
+  "architecture": {
+    "layers": 1,
+    "head_count": 1,
+    "hidden_width": 32,
+    "feed_forward_width": 64,
+    "context": 8
+  },
+  "history": [
+    {
+      "step": 0,
+      "train": {
+        "loss": 3.8771602506424117,
+        "answer_correct": 0,
+        "total": 160,
+        "answer_accuracy": 0.0
+      },
+      "validation": {
+        "loss": 3.8826727202151887,
+        "answer_correct": 0,
+        "total": 40,
+        "answer_accuracy": 0.0
+      }
+    },
+    {
+      "step": 25,
+      "train": {
+        "loss": 1.0837489096494834,
+        "answer_correct": 20,
+        "total": 160,
+        "answer_accuracy": 0.125
+      },
+      "validation": {
+        "loss": 1.1645769875826806,
+        "answer_correct": 5,
+        "total": 40,
+        "answer_accuracy": 0.125
+      }
+    },
+    {
+      "step": 50,
+      "train": {
+        "loss": 0.9485923563968202,
+        "answer_correct": 55,
+        "total": 160,
+        "answer_accuracy": 0.34375
+      },
+      "validation": {
+        "loss": 1.0471046637276697,
+        "answer_correct": 14,
+        "total": 40,
+        "answer_accuracy": 0.35
+      }
+    },
+    {
+      "step": 100,
+      "train": {
+        "loss": 0.7597518306311744,
+        "answer_correct": 80,
+        "total": 160,
+        "answer_accuracy": 0.5
+      },
+      "validation": {
+        "loss": 0.9767536970634285,
+        "answer_correct": 20,
+        "total": 40,
+        "answer_accuracy": 0.5
+      }
+    },
+    {
+      "step": 150,
+      "train": {
+        "loss": 0.6745457610436301,
+        "answer_correct": 160,
+        "total": 160,
+        "answer_accuracy": 1.0
+      },
+      "validation": {
+        "loss": 0.9254489664994491,
+        "answer_correct": 40,
+        "total": 40,
+        "answer_accuracy": 1.0
+      }
+    },
+    {
+      "step": 200,
+      "train": {
+        "loss": 0.654118645138575,
+        "answer_correct": 160,
+        "total": 160,
+        "answer_accuracy": 1.0
+      },
+      "validation": {
+        "loss": 0.935764275619011,
+        "answer_correct": 40,
+        "total": 40,
+        "answer_accuracy": 1.0
+      }
+    },
+    {
+      "step": 300,
+      "train": {
+        "loss": 0.6507215888907659,
+        "answer_correct": 160,
+        "total": 160,
+        "answer_accuracy": 1.0
+      },
+      "validation": {
+        "loss": 0.9769683863036246,
+        "answer_correct": 40,
+        "total": 40,
+        "answer_accuracy": 1.0
+      }
+    },
+    {
+      "step": 400,
+      "train": {
+        "loss": 0.649898828095826,
+        "answer_correct": 160,
+        "total": 160,
+        "answer_accuracy": 1.0
+      },
+      "validation": {
+        "loss": 0.9770083162603653,
+        "answer_correct": 40,
+        "total": 40,
+        "answer_accuracy": 1.0
+      }
+    }
+  ],
+  "samples": [
+    {
+      "prompt": "<bos> please today ask red fruit ->",
+      "expected": "cherry <eos>",
+      "before": "once <bos>",
+      "after": "cherry <eos>"
+    },
+    {
+      "prompt": "<bos> please today ask yellow vehicle ->",
+      "expected": "taxi <eos>",
+      "before": "once green",
+      "after": "taxi <eos>"
+    },
+    {
+      "prompt": "<bos> kindly again ask yellow fruit ->",
+      "expected": "banana <eos>",
+      "before": "once <bos>",
+      "after": "banana <eos>"
+    },
+    {
+      "prompt": "<bos> quickly once ask blue vehicle ->",
+      "expected": "submarine <eos>",
+      "before": "once <bos>",
+      "after": "submarine <eos>"
+    },
+    {
+      "prompt": "<bos> simply here ask yellow fruit ->",
+      "expected": "banana <eos>",
+      "before": "once <bos>",
+      "after": "banana <eos>"
+    }
+  ],
+  "gradient_check_max_abs_error": 5.798028029913027e-11,
+  "causality_check": true,
+  "all_parameter_arrays_updated": true,
+  "split": "i==j style-context combinations held out; no exact row overlap",
+  "example": "<bos> please again ask red fruit -> cherry <eos>",
+  "example_ids": [
+    0,
+    4,
+    10,
+    2,
+    14,
+    18,
+    3,
+    20,
+    1
+  ]
+}

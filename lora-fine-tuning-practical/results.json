@@ -1,0 +1,267 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "device": "CPU",
+  "dtype": "float32",
+  "train_count": 60,
+  "test_count": 15,
+  "trainable": 460800,
+  "total": 134975808,
+  "steps": 60,
+  "batch_size": 2,
+  "seconds": 233.10785173900013,
+  "losses": [
+    4.703491687774658,
+    5.125628471374512,
+    1.1434959173202515,
+    2.287928581237793,
+    0.6206204891204834,
+    0.331562876701355,
+    0.717953622341156,
+    0.3329537808895111,
+    1.0217102766036987,
+    0.5731676816940308,
+    0.3968808948993683,
+    0.7906817197799683,
+    0.36664578318595886,
+    0.8542819023132324,
+    0.26038700342178345,
+    0.7017138004302979,
+    0.04617687314748764,
+    0.9055789709091187,
+    0.6631154417991638,
+    0.3649179935455322,
+    0.347494512796402,
+    0.11488866806030273,
+    0.63785719871521,
+    0.24807187914848328,
+    0.22708813846111298,
+    0.12724550068378448,
+    0.21128398180007935,
+    0.015878690406680107,
+    0.5539211630821228,
+    0.32401493191719055,
+    0.6578595638275146,
+    0.011821946129202843,
+    0.011856121942400932,
+    0.021289454773068428,
+    0.3750227987766266,
+    0.23211325705051422,
+    0.07998745888471603,
+    0.028166690841317177,
+    0.05282117426395416,
+    0.008322471752762794,
+    0.014158481732010841,
+    0.02105049043893814,
+    0.2787732183933258,
+    0.0029879955109208822,
+    0.6848332285881042,
+    0.039546702057123184,
+    0.20349757373332977,
+    0.004286409355700016,
+    0.07316791266202927,
+    0.009356783702969551,
+    0.01006314530968666,
+    0.02114744670689106,
+    0.12243746966123581,
+    0.007679336238652468,
+    0.07513225823640823,
+    0.006316461134701967,
+    0.11999022960662842,
+    0.0017282245680689812,
+    0.0014061506371945143,
+    0.0011746073141694069
+  ],
+  "before": {
+    "exact_matches": 0,
+    "total": 15,
+    "results": [
+      {
+        "ticket": "The company card shows a pending debit for an expired membership.",
+        "expected": "PAY",
+        "generated": "I'm sorry for the inconvenience, but",
+        "exact": false
+      },
+      {
+        "ticket": "Please explain why this month's statement includes an extra service fee.",
+        "expected": "PAY",
+        "generated": "This month's statement includes an extra service",
+        "exact": false
+      },
+      {
+        "ticket": "Checkout reported failure, yet the transaction settled at my bank.",
+        "expected": "PAY",
+        "generated": "I'm sorry for the inconvenience, but",
+        "exact": false
+      },
+      {
+        "ticket": "Can our finance team get a corrected receipt for the overpayment?",
+        "expected": "PAY",
+        "generated": "We're currently working on a new system",
+        "exact": false
+      },
+      {
+        "ticket": "I returned the product but the reimbursement has not been credited.",
+        "expected": "PAY",
+        "generated": "I'm sorry to hear that you've",
+        "exact": false
+      },
+      {
+        "ticket": "After switching phones I no longer receive security challenges.",
+        "expected": "LOGIN",
+        "generated": "I'm sorry for the inconvenience, but",
+        "exact": false
+      },
+      {
+        "ticket": "My enterprise identity provider accepts me but the service denies entry.",
+        "expected": "LOGIN",
+        "generated": "I'm sorry to hear that you're",
+        "exact": false
+      },
+      {
+        "ticket": "I have forgotten the credentials and the recovery message never arrives.",
+        "expected": "LOGIN",
+        "generated": "I'm sorry to hear that you're",
+        "exact": false
+      },
+      {
+        "ticket": "I am stuck at account verification and cannot reach my workspace.",
+        "expected": "LOGIN",
+        "generated": "I'm sorry for the confusion, but",
+        "exact": false
+      },
+      {
+        "ticket": "After several wrong passcodes my user record has been temporarily blocked.",
+        "expected": "LOGIN",
+        "generated": "I'm sorry for the inconvenience, but",
+        "exact": false
+      },
+      {
+        "ticket": "The screen goes black when launching the analytics view.",
+        "expected": "BUG",
+        "generated": "I'm sorry for the inconvenience, but",
+        "exact": false
+      },
+      {
+        "ticket": "A downloaded spreadsheet is unreadable although generation says success.",
+        "expected": "BUG",
+        "generated": "I'm sorry for the confusion, but",
+        "exact": false
+      },
+      {
+        "ticket": "The menu covers the submit control on a narrow screen.",
+        "expected": "BUG",
+        "generated": "The menu covers the submit control on a",
+        "exact": false
+      },
+      {
+        "ticket": "Selecting the second filter leaves the application unresponsive.",
+        "expected": "BUG",
+        "generated": "I'm sorry for the confusion, but",
+        "exact": false
+      },
+      {
+        "ticket": "Records vanish from the table after editing an unrelated field.",
+        "expected": "BUG",
+        "generated": "I'm sorry for the confusion, but",
+        "exact": false
+      }
+    ]
+  },
+  "after": {
+    "exact_matches": 14,
+    "total": 15,
+    "results": [
+      {
+        "ticket": "The company card shows a pending debit for an expired membership.",
+        "expected": "PAY",
+        "generated": "PAY",
+        "exact": true
+      },
+      {
+        "ticket": "Please explain why this month's statement includes an extra service fee.",
+        "expected": "PAY",
+        "generated": "PAY",
+        "exact": true
+      },
+      {
+        "ticket": "Checkout reported failure, yet the transaction settled at my bank.",
+        "expected": "PAY",
+        "generated": "PAY",
+        "exact": true
+      },
+      {
+        "ticket": "Can our finance team get a corrected receipt for the overpayment?",
+        "expected": "PAY",
+        "generated": "PAY",
+        "exact": true
+      },
+      {
+        "ticket": "I returned the product but the reimbursement has not been credited.",
+        "expected": "PAY",
+        "generated": "PAY",
+        "exact": true
+      },
+      {
+        "ticket": "After switching phones I no longer receive security challenges.",
+        "expected": "LOGIN",
+        "generated": "BUG",
+        "exact": false
+      },
+      {
+        "ticket": "My enterprise identity provider accepts me but the service denies entry.",
+        "expected": "LOGIN",
+        "generated": "LOGIN",
+        "exact": true
+      },
+      {
+        "ticket": "I have forgotten the credentials and the recovery message never arrives.",
+        "expected": "LOGIN",
+        "generated": "LOGIN",
+        "exact": true
+      },
+      {
+        "ticket": "I am stuck at account verification and cannot reach my workspace.",
+        "expected": "LOGIN",
+        "generated": "LOGIN",
+        "exact": true
+      },
+      {
+        "ticket": "After several wrong passcodes my user record has been temporarily blocked.",
+        "expected": "LOGIN",
+        "generated": "LOGIN",
+        "exact": true
+      },
+      {
+        "ticket": "The screen goes black when launching the analytics view.",
+        "expected": "BUG",
+        "generated": "BUG",
+        "exact": true
+      },
+      {
+        "ticket": "A downloaded spreadsheet is unreadable although generation says success.",
+        "expected": "BUG",
+        "generated": "BUG",
+        "exact": true
+      },
+      {
+        "ticket": "The menu covers the submit control on a narrow screen.",
+        "expected": "BUG",
+        "generated": "BUG",
+        "exact": true
+      },
+      {
+        "ticket": "Selecting the second filter leaves the application unresponsive.",
+        "expected": "BUG",
+        "generated": "BUG",
+        "exact": true
+      },
+      {
+        "ticket": "Records vanish from the table after editing an unrelated field.",
+        "expected": "BUG",
+        "generated": "BUG",
+        "exact": true
+      }
+    ]
+  }
+}

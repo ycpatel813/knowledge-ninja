@@ -1,0 +1,306 @@
+{
+  "train": [
+    {
+      "ticket": "My credit card was charged twice for a single subscription.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "The invoice includes a charge I did not authorize.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "Please refund my cancelled order.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "My payment was declined although I have sufficient funds.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "There is an unexpected tax on the annual renewal.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "I need a receipt for last month's transaction.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "The pricing plan was billed in the wrong currency.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "Where can I update my payment method?",
+      "label": "PAY"
+    },
+    {
+      "ticket": "My coupon was not applied at checkout.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "I still see a fee after downgrading the plan.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "The bank statement shows three charges for my account.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "Can you return the amount for the duplicate purchase?",
+      "label": "PAY"
+    },
+    {
+      "ticket": "The promotional rate disappeared from my invoice.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "My subscription renewed even after I cancelled.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "I paid for ten seats but was invoiced for fifteen.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "Could you send the receipt to our accounting department?",
+      "label": "PAY"
+    },
+    {
+      "ticket": "The purchase failed but my bank balance was reduced.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "We have a disputed charge in this billing cycle.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "The credit note does not match the original amount.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "My monthly plan has the wrong price on the bill.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "I cannot sign in after changing my password.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "The verification code never arrived in my inbox.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "I get locked out after entering the passcode.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "Please reset the password for my account.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "The authenticator app was deleted from my phone.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "I cannot access my account with the registered email.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "Single sign on keeps returning an authentication error.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "The password reset link has expired.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "My recovery email is no longer accessible.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "Two factor authentication will not accept the backup code.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "The sign-in page rejects my credentials.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "I forgot the username tied to this account.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "I lost the device that receives my security codes.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "The login link redirects me back to authentication.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "I want to reset my access PIN.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "Account authentication asks for a code I cannot receive.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "I am unable to unlock my profile.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "The account says my password is incorrect.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "My reset email takes me to a broken authentication page.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "I need help recovering access to my account.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "The dashboard crashes whenever I open the reports tab.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "Exporting a report causes a blank white screen.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "The application freezes when I upload an image.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "Clicking the save button does not update the form.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "The calendar shows an incorrect date for a saved event.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "The search results disappear while typing a query.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "The CSV export produces a corrupt file.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "Notifications repeat continuously after I close the app.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "The mobile layout overlaps the navigation buttons.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "The editor loses text when I switch between tabs.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "The table sorts numbers as alphabetical strings.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "An image disappears when I rotate the screen.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "The API returns a server error for valid input.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "The chart does not load when a filter is selected.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "The application hangs when opening an attachment.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "Pressing back causes the interface to crash.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "Saved settings are not reflected in the application.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "Uploading a document breaks the preview panel.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "The export button becomes permanently disabled.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "The app displays stale data after refreshing.",
+      "label": "BUG"
+    }
+  ],
+  "test": [
+    {
+      "ticket": "The company card shows a pending debit for an expired membership.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "Please explain why this month's statement includes an extra service fee.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "Checkout reported failure, yet the transaction settled at my bank.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "Can our finance team get a corrected receipt for the overpayment?",
+      "label": "PAY"
+    },
+    {
+      "ticket": "I returned the product but the reimbursement has not been credited.",
+      "label": "PAY"
+    },
+    {
+      "ticket": "After switching phones I no longer receive security challenges.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "My enterprise identity provider accepts me but the service denies entry.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "I have forgotten the credentials and the recovery message never arrives.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "I am stuck at account verification and cannot reach my workspace.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "After several wrong passcodes my user record has been temporarily blocked.",
+      "label": "LOGIN"
+    },
+    {
+      "ticket": "The screen goes black when launching the analytics view.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "A downloaded spreadsheet is unreadable although generation says success.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "The menu covers the submit control on a narrow screen.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "Selecting the second filter leaves the application unresponsive.",
+      "label": "BUG"
+    },
+    {
+      "ticket": "Records vanish from the table after editing an unrelated field.",
+      "label": "BUG"
+    }
+  ]
+}

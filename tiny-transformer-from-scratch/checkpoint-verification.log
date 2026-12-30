@@ -1,0 +1,10 @@
+Reloaded validation: {'loss': 0.9770083162603653, 'answer_correct': 40, 'total': 40, 'answer_accuracy': 1.0}
+<bos> please today ask red fruit -> => cherry <eos> | expected: cherry <eos>
+<bos> please today ask red vehicle -> => firetruck <eos> | expected: firetruck <eos>
+<bos> please today ask blue fruit -> => blueberry <eos> | expected: blueberry <eos>
+<bos> please today ask blue vehicle -> => submarine <eos> | expected: submarine <eos>
+<bos> please today ask green fruit -> => pear <eos> | expected: pear <eos>
+<bos> please today ask green vehicle -> => tractor <eos> | expected: tractor <eos>
+<bos> please today ask yellow fruit -> => banana <eos> | expected: banana <eos>
+<bos> please today ask yellow vehicle -> => taxi <eos> | expected: taxi <eos>
+Checkpoint, validation, and causal mask: PASS

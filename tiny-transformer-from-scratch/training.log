@@ -1,0 +1,15 @@
+Vocab=28 Params=10,556 Train=160 Validation=40
+Gradient finite-difference max abs error: 5.798e-11; causal mask PASS
+step=000 train_loss=3.8772 val_loss=3.8827 val_answer=0/40
+step=025 train_loss=1.0837 val_loss=1.1646 val_answer=5/40
+step=050 train_loss=0.9486 val_loss=1.0471 val_answer=14/40
+step=100 train_loss=0.7598 val_loss=0.9768 val_answer=20/40
+step=150 train_loss=0.6745 val_loss=0.9254 val_answer=40/40
+step=200 train_loss=0.6541 val_loss=0.9358 val_answer=40/40
+step=300 train_loss=0.6507 val_loss=0.9770 val_answer=40/40
+step=400 train_loss=0.6499 val_loss=0.9770 val_answer=40/40
+Prompt: <bos> please today ask red fruit -> | expected: cherry <eos> | before: once <bos> | after: cherry <eos>
+Prompt: <bos> please today ask yellow vehicle -> | expected: taxi <eos> | before: once green | after: taxi <eos>
+Prompt: <bos> kindly again ask yellow fruit -> | expected: banana <eos> | before: once <bos> | after: banana <eos>
+Prompt: <bos> quickly once ask blue vehicle -> | expected: submarine <eos> | before: once <bos> | after: submarine <eos>
+Prompt: <bos> simply here ask yellow fruit -> | expected: banana <eos> | before: once <bos> | after: banana <eos>
