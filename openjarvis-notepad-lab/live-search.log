@@ -1,0 +1,5 @@
+MODEL qwen2.5-0.5b ENGINE llamacpp LOCAL healthy
+REQUEST Search my notes for Friday.
+TOOL_RESULT notepad True {"matches": [{"title": "release", "body": "Deploy Friday at 4 PM"}]}
+ANSWER The search returned a note titled "release" with the body "Deploy Friday at 4 PM".
+TURNS 2 ELAPSED 4.49
