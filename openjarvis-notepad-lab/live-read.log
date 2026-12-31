@@ -1,0 +1,5 @@
+MODEL qwen2.5-0.5b ENGINE llamacpp LOCAL healthy
+REQUEST Read the note titled release.
+TOOL_RESULT notepad True {"title": "release", "body": "Deploy Friday at 4 PM"}
+ANSWER The note titled "release" has been read. The body of the note is: "Deploy Friday at 4 PM".
+TURNS 2 ELAPSED 6.76
