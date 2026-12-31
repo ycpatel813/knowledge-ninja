@@ -1,0 +1,10 @@
+test_duplicate_not_overwritten (test_notepad.NoteTests.test_duplicate_not_overwritten) ... ok
+test_invalid_id_and_operation (test_notepad.NoteTests.test_invalid_id_and_operation) ... ok
+test_persistence (test_notepad.NoteTests.test_persistence) ... ok
+test_search (test_notepad.NoteTests.test_search) ... ok
+test_sql_injection_stored_as_text (test_notepad.NoteTests.test_sql_injection_stored_as_text) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.042s
+
+OK
