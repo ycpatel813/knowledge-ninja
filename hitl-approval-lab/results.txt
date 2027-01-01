@@ -1,0 +1,11 @@
+PASS pause:          BLOCKED:PENDING | outbox=0
+PASS restart/resume: APPROVED -> EXECUTED | outbox=1
+PASS duplicate:      ALREADY_EXECUTED | outbox=1
+PASS reject:         REJECTED | outbox=0
+PASS edit:           v2 PENDING | v1 approval rejected
+PASS edited approval: EXECUTED | body=Recovery ongoing
+PASS timeout:        EXPIRED | outbox=0
+PASS untrusted:      UNAUTHORIZED | outbox=0
+PASS late resume:    EXPIRED | outbox=0
+Audit A: PROPOSED -> APPROVED -> EXECUTED
+9 checks passed. No real external actions.
