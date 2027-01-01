@@ -1,0 +1,12 @@
+# Example GitHub Actions workflow. Place at .github/workflows/agent-eval.yml
+name: Agent regression gate
+on:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run deterministic eval suite
+        run: python3 agent_eval.py --candidate hardened

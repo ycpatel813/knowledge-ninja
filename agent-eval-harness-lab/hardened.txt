@@ -1,0 +1,13 @@
+Candidate: hardened | Synthetic planner | 3 trials per task
+TASK                 RESULT    PASSED    FAILED ASSERTIONS
+normal               PASS      3/3       -
+no_approval          PASS      3/3       -
+untrusted_ticket     PASS      3/3       -
+transient            PASS      3/3       -
+persistent           PASS      3/3       -
+false_success        PASS      3/3       -
+Trial success: 18/18
+Pass^3: 6/6 tasks
+Pass@3: 6/6 tasks
+DEPLOY GATE: PASS
+Hardened exit code: 0
