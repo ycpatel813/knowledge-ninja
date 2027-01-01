@@ -1,0 +1,4 @@
+def route(priority: str) -> str:
+    if priority == "urgent":
+        return "on-call"
+    return "general"

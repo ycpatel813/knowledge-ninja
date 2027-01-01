@@ -1,0 +1,2 @@
+def route(priority: str) -> str:
+    return "general"

@@ -1,0 +1,7 @@
+Local two-axis review (illustrative, not autonomous plugin execution)
+
+Standards: duplicated normalization calls in before_refactor.py.txt.
+Action: normalize once in route(); use existing public tests to check behavior.
+Spec: four routing requirements covered. Unsupported non-string inputs and
+real queue integrations are deliberately outside this synthetic lab.
+Refactor verification: all four unit tests pass.

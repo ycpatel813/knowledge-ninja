@@ -1,0 +1,8 @@
+test_normal_routes_to_general (test_router.RoutingTests.test_normal_routes_to_general) ... ok
+test_urgent_routes_to_on_call (test_router.RoutingTests.test_urgent_routes_to_on_call) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK
+Exit status: 0

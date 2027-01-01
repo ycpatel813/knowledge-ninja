@@ -1,0 +1,14 @@
+import unittest
+from router import route
+
+
+class RoutingTests(unittest.TestCase):
+    def test_normal_routes_to_general(self):
+        self.assertEqual(route("normal"), "general")
+
+    def test_urgent_routes_to_on_call(self):
+        self.assertEqual(route("urgent"), "on-call")
+
+
+if __name__ == "__main__":
+    unittest.main()

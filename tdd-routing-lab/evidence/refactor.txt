@@ -1,0 +1,10 @@
+test_normal_routes_to_general (test_router.RoutingTests.test_normal_routes_to_general) ... ok
+test_priority_is_case_and_space_insensitive (test_router.RoutingTests.test_priority_is_case_and_space_insensitive) ... ok
+test_unknown_priority_is_rejected (test_router.RoutingTests.test_unknown_priority_is_rejected) ... ok
+test_urgent_routes_to_on_call (test_router.RoutingTests.test_urgent_routes_to_on_call) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
+Exit status: 0

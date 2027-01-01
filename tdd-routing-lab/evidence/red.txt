@@ -1,0 +1,19 @@
+test_normal_routes_to_general (test_router.RoutingTests.test_normal_routes_to_general) ... ok
+test_urgent_routes_to_on_call (test_router.RoutingTests.test_urgent_routes_to_on_call) ... FAIL
+
+======================================================================
+FAIL: test_urgent_routes_to_on_call (test_router.RoutingTests.test_urgent_routes_to_on_call)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "demo/test_router.py", line 10, in test_urgent_routes_to_on_call
+    self.assertEqual(route("urgent"), "on-call")
+AssertionError: 'general' != 'on-call'
+- general
++ on-call
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+FAILED (failures=1)
+Exit status: 1

@@ -1,0 +1,9 @@
+missing.txt: ERROR: file not found
+notes.txt: Release checklist: tests and review.
+SDK 2.0.0 valid: True
+Trajectory: notepad-lab completed | steps: 4
+Action: read-missing.txt -> ERROR: file not found
+Action: read-notes.txt -> Release checklist: tests and review.
+Rejected: non-contiguous-step-id Non-contiguous step_id 99 after 1 in trajectory 'notepad-lab'.
+Rejected: non-contiguous-step-id Non-contiguous step_id 3 after 99 in trajectory 'notepad-lab'.
+Negative check: PASS
