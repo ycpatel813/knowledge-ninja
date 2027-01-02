@@ -1,0 +1,20 @@
+{
+  "teacher": {
+    "accuracy_pct": 66.5,
+    "params": 2627,
+    "fp32_parameter_bytes": 10508,
+    "median_batch128_us": 34.94
+  },
+  "baseline": {
+    "accuracy_pct": 66.6,
+    "params": 83,
+    "fp32_parameter_bytes": 332,
+    "median_batch128_us": 19.4
+  },
+  "distilled": {
+    "accuracy_pct": 65.65,
+    "params": 83,
+    "fp32_parameter_bytes": 332,
+    "median_batch128_us": 18.78
+  }
+}

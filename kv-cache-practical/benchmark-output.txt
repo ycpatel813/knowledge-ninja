@@ -1,0 +1,14 @@
+Python 3.12.16 | NumPy 2.3.5 | CPU | float32
+2 layers | 4 heads | head dim 16 | 1 BLAS thread
+24 new IDs | 7 repeats | median wall time, includes prefill
+Untrained model; synthetic IDs. Same weights and prompt in both modes.
+Prompt  32 | OFF    34.38 ms | ON   19.66 ms |  1.75x
+  Equal generated IDs: PASS | Max logit delta 1.43e-06
+  KV payload 56320 bytes (55.0 KiB) | OFF persistent KV 0
+Prompt 128 | OFF   100.52 ms | ON   13.58 ms |  7.40x
+  Equal generated IDs: PASS | Max logit delta 1.19e-06
+  KV payload 154624 bytes (151.0 KiB) | OFF persistent KV 0
+Prompt 256 | OFF   188.84 ms | ON   14.21 ms | 13.29x
+  Equal generated IDs: PASS | Max logit delta 1.49e-06
+  KV payload 285696 bytes (279.0 KiB) | OFF persistent KV 0
+PASS: all exact ID, tolerance and cache-byte assertions.

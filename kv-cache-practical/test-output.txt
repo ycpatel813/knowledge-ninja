@@ -1,0 +1,7 @@
+test_exact_generation_and_logits (test_kv_benchmark.TestCache.test_exact_generation_and_logits) ... ok
+test_prefill_and_single_step (test_kv_benchmark.TestCache.test_prefill_and_single_step) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.086s
+
+OK

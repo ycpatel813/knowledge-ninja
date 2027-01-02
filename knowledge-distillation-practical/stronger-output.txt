@@ -1,0 +1,6 @@
+Scenario B: teacher train=20500 | each student train=500 | test=2000
+Same student initialization + training batches + epochs: PASS
+Frozen teacher unchanged: PASS
+teacher    67.40%
+baseline   62.40%
+distilled  64.10%

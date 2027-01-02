@@ -1,0 +1,9 @@
+PyTorch 2.16.0+cpu | CPU | threads=1
+Train=3000 | Test=2000 | Three classes | T=3 | alpha=0.5
+Same student initialization + training batches + epochs: PASS
+Frozen teacher unchanged: PASS
+Model       Accuracy     Params    FP32 bytes    Median batch128
+teacher       66.50%      2627         10508         34.94 us
+baseline      66.60%        83           332         19.40 us
+distilled     65.65%        83           332         18.78 us
+Student architectures and parameter counts identical: PASS
