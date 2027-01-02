@@ -1,0 +1,8 @@
+test_exact_match_many_cases (test_speculative.TestGreedySpeculative.test_exact_match_many_cases) ... ok
+test_perfect_accepts_and_emits_bonus (test_speculative.TestGreedySpeculative.test_perfect_accepts_and_emits_bonus) ... ok
+test_poor_rejects_every_round (test_speculative.TestGreedySpeculative.test_poor_rejects_every_round) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.036s
+
+OK

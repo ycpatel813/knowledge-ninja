@@ -1,0 +1,8 @@
+Python 3.12.16 | NumPy 2.3.5 | CPU
+Synthetic bigram model | 32 new IDs | k=4 | 21 repeats
+Baseline target calls: 32
+perfect: target calls= 7 | verified positions= 33 | accepted=26/ 26 (100.0%) | corrections= 0 | bonus= 6 | exact match PASS
+  mixed: target calls=11 | verified positions= 53 | accepted=22/ 42 (52.4%) | corrections=10 | bonus= 0 | exact match PASS
+   poor: target calls=32 | verified positions=154 | accepted= 0/122 (0.0%) | corrections=32 | bonus= 0 | exact match PASS
+Same output: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]
+Timings are local toy-model wall time, NOT an LLM speed benchmark.
